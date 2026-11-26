@@ -11,7 +11,7 @@ The TotK VR mod (TotKVR_Launcher.exe, user\load\...\TotK VR\*) is licensed under
 The bundled emulator (lichii.exe, eden-cli.exe and its DLLs and plugins) is a modified Lichii, licensed under the
 GNU General Public License v3.0: licenses\lichii\LICENSE.txt. Its third-party components' licences (including Qt,
 LGPL-3.0) are in licenses\lichii\LICENSES. The modified emulator source is published at:
-  <link to your lichii-totkvr repository and the matching tag>
+  the "emulator" folder of this repository (based on zortos293/Lichii, https://github.com/zortos293/Lichii)
 
 No Nintendo files are included: no keys, firmware, game files, saves or shader caches. You need your own copy of
 The Legend of Zelda: Tears of the Kingdom (1.4.3) and your own keys.

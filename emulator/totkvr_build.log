@@ -1,0 +1,8 @@
+[0/2] Re-checking globbed directories...
+[1/8] Building CXX object src\video_core\CMakeFiles\video_core.dir\renderer_opengl\gl_texture_cache_base.cpp.obj
+[2/8] Building CXX object src\video_core\CMakeFiles\video_core.dir\renderer_opengl\gl_graphics_pipeline.cpp.obj
+[3/8] Building CXX object src\video_core\CMakeFiles\video_core.dir\renderer_vulkan\vk_texture_cache_base.cpp.obj
+[4/8] Building CXX object src\video_core\CMakeFiles\video_core.dir\renderer_vulkan\vk_graphics_pipeline.cpp.obj
+[5/8] Linking CXX static library src\video_core\video_core.lib
+[6/8] Linking CXX executable bin\eden-cli.exe
+[7/8] Linking CXX executable bin\lichii.exe
