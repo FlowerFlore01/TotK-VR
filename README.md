@@ -15,6 +15,16 @@ Everything ships together in one download: unzip it, add your own game and keys,
 
 **Still in active development:** TotK VR is a work in progress. I play it constantly and fix bugs as I find them, so expect regular updates. If you run into something, please open an issue with what happened and where.
 
+## Getting started
+
+1. Download the latest `.zip` from [Releases](../../releases) and unzip it anywhere.
+2. Put your own `prod.keys` and `title.keys` (from your own Switch) in `totk-lite\user\keys`.
+3. Start your headset's PC connection (for example Virtual Desktop) so your OpenXR runtime is running.
+4. Double-click `TotKVR_Launcher.exe` (or `Start TotK lite.cmd`, which does the same).
+5. In Lichii, add the folder with your copy of Tears of the Kingdom, make sure it's updated to version 1.4.3, and start the game.
+
+The first launch builds the shader cache, so expect some stutter for the first few minutes.
+
 ## Controls
 
 <a href="docs/controls.svg"><img src="docs/controls.svg" width="720" alt="TotK VR controls: left hand, right hand, body and motion gestures, and menu controls"></a>

@@ -402,6 +402,16 @@ int wmain(int argc, wchar_t** argv) {
     // 4. Start Lichii with the layer's enable variable. Child processes inherit it.
     SetEnvironmentVariableW(L"ENABLE_TOTKVR", L"1");
     SetEnvironmentVariableW(L"TOTKVR_LOG", log_path.c_str());
+    // The emulator's stereo switches (emulator totkvr_stereo.h): the right eye drawn by the emulator, with BetterVR's
+    // method (PORT). Set here so starting the launcher alone runs the mod fully, as the start .cmd did. A value the
+    // caller already set (a start .cmd, the rig) is kept: EDEN_TOTKVR_STEREO=0 still turns stereo off.
+    for (const wchar_t* name : {L"EDEN_TOTKVR_STEREO", L"EDEN_TOTKVR_STEREO_SKIP2", L"EDEN_TOTKVR_STEREO_KEEP",
+                                L"EDEN_TOTKVR_STEREO_PORT"}) {
+        wchar_t current[16]{};
+        if (GetEnvironmentVariableW(name, current, 16) == 0 && GetLastError() == ERROR_ENVVAR_NOT_FOUND) {
+            SetEnvironmentVariableW(name, L"1");
+        }
+    }
 
     std::wstring cmd = QuoteArg(lichii_exe.native());
     for (const auto& a : lichii_args) {
