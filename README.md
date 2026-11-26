@@ -1,6 +1,20 @@
 # TotK-VR
 Full VR for The Legend of Zelda: Tears of the Kingdom (1.4.3) on the Lichii emulator. True stereo 3D, head tracking, Link's body in first person, motion controls with real sword swings, and the BetterVR control layout for OpenXR headsets. Bring your own game.
 
+## About
+
+**Why I built it:** BetterVR showed how good Breath of the Wild can be in VR, but Tears of the Kingdom had nothing like it. I wanted to explore Hyrule, the sky islands and the Depths from Link's own eyes, so I set out to bring the same kind of experience to TotK.
+
+**How it works:** TotK VR has three parts that work together:
+
+- **A modified emulator** (based on Lichii) that renders the game a second time for your right eye, so both eyes get their own true view.
+- **A code module inside the game** that hooks the game's camera, Link's body and his actions: per-eye cameras, crouch and riding height, climbing, held items and sword swings.
+- **A VR layer** that sends the picture to your headset through OpenXR, tracks your head and hands, and maps your controllers. The control scheme follows BetterVR's.
+
+Everything ships together in one download: unzip it, add your own game and keys, and play.
+
+**Still in active development:** TotK VR is a work in progress. I play it constantly and fix bugs as I find them, so expect regular updates. If you run into something, please open an issue with what happened and where.
+
 ## Controls
 
 <a href="docs/controls.svg"><img src="docs/controls.svg" width="720" alt="TotK VR controls: left hand, right hand, body and motion gestures, and menu controls"></a>
