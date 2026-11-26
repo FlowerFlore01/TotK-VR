@@ -1,0 +1,5 @@
+LIBRARY TotKVR_Layer
+EXPORTS
+    vkNegotiateLoaderLayerInterfaceVersion
+    vkGetInstanceProcAddr = Layer_vkGetInstanceProcAddr
+    vkGetDeviceProcAddr = Layer_vkGetDeviceProcAddr
