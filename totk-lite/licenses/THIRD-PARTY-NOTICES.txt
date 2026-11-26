@@ -5,13 +5,19 @@ The TotK VR mod (TotKVR_Launcher.exe, user\load\...\TotK VR\*) is licensed under
 
 - BotW-BetterVR, Copyright (c) 2021 Crementif - https://github.com/Crementif/BotW-BetterVR
   Full licence text: licenses\mod\BetterVR-MIT.txt
-- totk-60fps-1.4.3 (dynamic frame rate timing), by flabanabba8 - MIT licence
+- totk-60fps-1.4.3 (dynamic frame rate timing), Copyright (c) 2026 flabanabba8 - MIT licence
+  https://github.com/flabanabba8/totk-60fps-1.4.3
   Standard MIT licence text: licenses\lichii\LICENSES\MIT.txt
 
 The bundled emulator (lichii.exe, eden-cli.exe and its DLLs and plugins) is a modified Lichii, licensed under the
 GNU General Public License v3.0: licenses\lichii\LICENSE.txt. Its third-party components' licences (including Qt,
 LGPL-3.0) are in licenses\lichii\LICENSES. The modified emulator source is published at:
   the "emulator" folder of this repository (based on zortos293/Lichii, https://github.com/zortos293/Lichii)
+  The files changed for TotK VR are listed in emulator\TOTKVR_CHANGES.md.
+
+dxcompiler.dll and dxil.dll are Microsoft's DirectX Shader Compiler (version 1.9.2602), redistributed unmodified
+with the emulator under Microsoft's terms: licenses\directx-shader-compiler\ (LICENSE-MS.txt for dxil.dll,
+LICENSE-LLVM.txt and LICENSE-MIT.txt for dxcompiler.dll). https://github.com/microsoft/DirectXShaderCompiler
 
 No Nintendo files are included: no keys, firmware, game files, saves or shader caches. You need your own copy of
 The Legend of Zelda: Tears of the Kingdom (1.4.3) and your own keys.

@@ -21,3 +21,19 @@ Click the image for the full-size version.
 TotK VR was built and tested on an **NVIDIA RTX 4060** with a **13th-gen Intel Core i5**.
 
 Tears of the Kingdom is heavy on both the CPU and the GPU under emulation, and VR adds to that. On that setup it holds a steady **60 fps nearly everywhere** even with upscaling. The exceptions are big towns such as **Lookout Landing** and **Kakariko Village**, where it dips around 47-50. A faster CPU helps most there.
+
+## Credits
+
+- **[BetterVR](https://github.com/Crementif/BotW-BetterVR)** by Crementif and contributors: the control layout, body slots, gestures and much of the camera and controls code are ported from it (MIT).
+- **[Lichii](https://github.com/zortos293/Lichii)** by zortos293, built on the Eden and yuzu emulators: the bundled emulator, modified for TotK VR (GPL-3.0). The changes are listed in [`emulator/TOTKVR_CHANGES.md`](emulator/TOTKVR_CHANGES.md).
+- **[totk-60fps-1.4.3](https://github.com/flabanabba8/totk-60fps-1.4.3)** by flabanabba8: the dynamic frame-rate timing (MIT).
+
+Full licence texts are in [`totk-lite/licenses`](totk-lite/licenses), including Microsoft's DirectX Shader Compiler, Qt and the emulator's other components.
+
+## License
+
+TotK VR is licensed under the [GNU General Public License v3.0](LICENSE).
+
+## Disclaimer
+
+This project is not affiliated with, endorsed by or sponsored by Nintendo. The Legend of Zelda: Tears of the Kingdom is a trademark of Nintendo. No Nintendo files are included: no game files, keys, firmware, saves or shader caches. You need your own copy of the game (version 1.4.3) and your own keys from your own Switch.
